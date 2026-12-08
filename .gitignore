@@ -1,0 +1,23 @@
+# Виртуальные окружения
+.venv/
+.venv1/
+
+# Настройки PyCharm
+.idea/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Кеш инструментов проверки
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Сборка пакета
+*.egg-info/
+build/
+dist/
+
+# Системные файлы macOS
+.DS_Store
